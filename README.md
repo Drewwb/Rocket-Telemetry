@@ -78,7 +78,9 @@ Open the URL Vite prints (default `http://localhost:5173`). The dashboard connec
 .
 ├── backend/            # Rust + Axum WebSocket server
 │   └── src/
-│       └── main.rs     # server, telemetry generation, launch sequence
+│       ├── main.rs       # server and routes
+│       ├── telemetry.rs  # simulated sensor readings, launch sequence
+│       └── websocket.rs  # WebSocket handler that streams readings
 └── frontend/           # SvelteKit dashboard
     └── src/
         ├── routes/     # main page (gauges + chart)
